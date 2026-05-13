@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cilvēka bērns</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0b1f3a,#124f57,#d8b400);
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+header::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+}
+
+.hero{
+    position:relative;
+    z-index:2;
+    animation:fade 2s ease;
+}
+
+.hero h1{
+    font-size:80px;
+    color:#ffe600;
+    text-shadow:0 0 25px #000;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:24px;
+    color:#9ffcff;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:rgba(0,0,0,0.8);
+    padding:15px;
+    backdrop-filter:blur(10px);
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffe600;
+}
+
+section{
+    padding:90px 12%;
+}
+
+.section-title{
+    font-size:48px;
+    margin-bottom:30px;
+    color:#ffe600;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:25px;
+    padding:35px;
+    backdrop-filter:blur(15px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    margin-bottom:40px;
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.character img{
+    width:100%;
+    border-radius:20px;
+    margin-bottom:15px;
+    height:250px;
+    object-fit:cover;
+}
+
+.character h3{
+    color:#ffe600;
+    margin-bottom:10px;
+}
+
+.video-box{
+    display:flex;
+    justify-content:center;
+}
+
+iframe{
+    width:100%;
+    max-width:900px;
+    height:500px;
+    border:none;
+    border-radius:25px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.5);
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#000;
+    color:#aaa;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>CILVĒKA BĒRNS</h1>
+        <p>Jāņa Klīdzēja slavenais romāns</p>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#sakums">Sākums</a></li>
+        <li><a href="#autors">Autors</a></li>
+        <li><a href="#vide">Vide</a></li>
+        <li><a href="#varoni">Varoņi</a></li>
+        <li><a href="#atzinas">Atziņas</a></li>
+        <li><a href="#kultura">Kultūra</a></li>
+        <li><a href="#video">Video</a></li>
+    </ul>
+</nav>
+
+<section id="sakums">
+    <h2 class="section-title">Sākums</h2>
+
+    <div class="card">
+        <p>
+            "Cilvēka bērns" ir viens no pazīstamākajiem latviešu literatūras darbiem,
+            kuru sarakstījis Jānis Klīdzējs. Grāmata stāsta par bērnību Latgalē,
+            par ģimenes dzīvi, draudzību, ticību un cilvēka attīstību.
+            Galvenais varonis Boņs piedzīvo gan priecīgus, gan skumjus notikumus,
+            mācoties izprast pasauli un cilvēkus sev apkārt.
+        </p>
+
+        <br>
+
+        <p>
+            Romāns ir emocionāls, dziļš un ļoti sirsnīgs. Tas atspoguļo Latgales
+            kultūru, tradīcijas un lauku dzīvi senākos laikos.
+            Grāmatā liela nozīme ir ģimenei, ticībai un cilvēcībai.
+        </p>
+    </div>
+</section>
+
+<section id="autors">
+    <h2 class="section-title">Autors</h2>
+
+    <div class="card">
+        <p>
+            Jānis Klīdzējs bija latviešu rakstnieks, dzimis Latgalē.
+            Viņa darbos bieži tiek attēlota lauku dzīve,
+            cilvēku attiecības un garīgās vērtības.
+            Rakstnieks lielu uzmanību pievērsa bērna skatījumam uz pasauli.
+        </p>
+
+        <br>
+
+        <p>
+            "Cilvēka bērns" kļuva par vienu no viņa nozīmīgākajiem darbiem
+            un vēlāk tika ekranizēts filmā.
+        </p>
+    </div>
+</section>
+
+<section id="vide">
+    <h2 class="section-title">Vide</h2>
+
+    <div class="grid">
+
+        <div class="card character">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80">
+            <h3>Latgales daba</h3>
+            <p>
+                Grāmatā ļoti svarīga ir daba — lauki, meži, upes un ciemi.
+                Tie rada mierīgu un reizē emocionālu atmosfēru.
+            </p>
+        </div>
+
+        <div class="card character">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1000&q=80">
+            <h3>Lauku dzīve</h3>
+            <p>
+                Attēlota vienkārša cilvēku ikdiena, smags darbs un ģimenes vērtības.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="varoni">
+    <h2 class="section-title">Varoņi</h2>
+
+    <div class="grid">
+
+        <div class="card character">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=80">
+            <h3>Boņs</h3>
+            <p>
+                Galvenais varonis — zinātkārs, labsirdīgs un emocionāls zēns,
+                kurš cenšas saprast pasauli.
+            </p>
+        </div>
+
+        <div class="card character">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=80">
+            <h3>Ģimene</h3>
+            <p>
+                Boņa ģimene ir ļoti svarīga viņa dzīvē.
+                Viņi māca cieņu, darbu un mīlestību.
+            </p>
+        </div>
+
+        <div class="card character">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=80">
+            <h3>Draugi</h3>
+            <p>
+                Draudzība palīdz Boņam augt un iepazīt dzīves dažādās puses.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="atzinas">
+    <h2 class="section-title">Atziņas</h2>
+
+    <div class="card">
+        <ul style="line-height:2; font-size:20px;">
+            <li>Ģimene ir viena no svarīgākajām vērtībām.</li>
+            <li>Bērnība ir cilvēka personības pamats.</li>
+            <li>Cilvēcība un labsirdība vienmēr ir svarīga.</li>
+            <li>Draudzība palīdz pārvarēt grūtības.</li>
+            <li>Ticība un cerība dod spēku dzīvē.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="kultura">
+    <h2 class="section-title">Kultūra</h2>
+
+    <div class="card">
+        <p>
+            Romāns ļoti spilgti attēlo Latgales kultūru:
+            valodu, tradīcijas, reliģiju un dzīvesveidu.
+            Tas palīdz saglabāt latviešu kultūras mantojumu
+            un iepazīstina lasītājus ar seno lauku dzīvi.
+        </p>
+
+        <br>
+
+        <p>
+            "Cilvēka bērns" ir nozīmīgs darbs latviešu literatūrā,
+            jo tas parāda cilvēka garīgo pasauli,
+            bērnības skaistumu un dzīves vērtības.
+        </p>
+    </div>
+</section>
+
+<section id="video">
+    <h2 class="section-title">Video</h2>
+
+    <div class="video-box">
+        <iframe 
+        src="https://www.youtube.com/embed/TX9qSaGXFyg"
+        allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+
+
+</body>
+</html>
